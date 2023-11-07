@@ -1,6 +1,6 @@
 * Connectors should be stored in a dictionary (Lidia)
 * Close and open connectors manually (Lidia)
-* Remove elements (Lidia)
+* Remove a single element and remove a single element + its children (Lidia)
 * Adaptable triangles’ dimensions for more ideal curvature approximation (Liuba + Lidia)
 * Mirrored RF-unit (Liuba)
 * Closing branches (only half way implemented) (Liuba + Lidia)
