@@ -2,7 +2,7 @@
 * Close and open connectors manually (Lidia)
 * Visualize and remove a single element and its children (Lidia)
 * Adaptable triangles’ dimensions for more ideal curvature approximation (Liuba + Lidia)
-* Mirrored RF-unit (Liuba)
+* ~Mirrored RF-unit (Liuba)~
 * Closing branches (only half way implemented) (Liuba + Lidia)
 * Visualize joints/connectors correctly (revise)
 * Add stabilizers (e.g. connect key 15 and key 26)
